@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>SUNBEST ENTERPRISES NG LTD</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="container header-inner">
+                <div class="brand">
+                    <img src="images/logo.jpg" alt="logo" class="logo" />
+                    <div class="brand-name">SUNBEST ENTERPRISES NIG LTD</div>
+                </div>
+                <nav class="nav desktop-nav">
+                    <a href="#hero">Home</a>
+                    <a href="#cars">Cars</a>                
+                    <a href="#properties">Properties</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <button class="nav-toggle" id="navToggle" aria-label="Open menu">☰</button>
+            </div>
+            <div class="mobile-sidebar" id="mobileSidebar" aria-hidden="true">
+                <button class="close-sidebar" id="closeSidebar">×</button>
+                <nav class="nav mobile-nav">
+                    <a href="#hero">Home</a>
+                    <a href="#cars">Cars</a>
+                    <a href="#properties">Properties</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+            </div>
+        </header>
+
+        <section id="hero" class="hero">
+            <div class="container hero-content">
+                <h1 class="rotator" id="heroTitle"><span class="rotator-text">Quality Cars & Properties</span></h1>
+                <p class="lead">Trusted dealership — great prices, verified listings.</p>
+                <a href="#cars" class="btn btn-primary">Browse Cars</a>
+            </div>
+        </section>
+
+        <main class="container">
+            <section id="cars" class="section">
+                <h2 class="section-title">Cars</h2>
+                <div class="grid">
+                    <!-- Toyota Highlander -->
+                    <article class="product">
+                        <figure class="product-figure">
+                            <img src="images/toyota  lander/lander 1.jpg" alt="Toyota Highlander" />
+                        </figure>
+                        <div class="product-badge">
+                            <div class="product-type">TOYOTA</div>
+                            <h3 class="product-name">Toyota Highlander</h3>
+                            <p class="product-price">$5,500</p>
+                            <button class="view-details" data-name="Toyota Highlander" data-price="$5,500" data-images='["images/toyota  lander/lander 1.jpg","images/toyota  lander/lander 2.jpg","images/toyota  lander/lander 3.jpg","images/toyota  lander/lander 4.jpg","images/toyota  lander/lander 5.jpg"]'>View Details</button>
+                        </div>
+                    </article>
+
+                    <!-- Mercedes -->
+                    <article class="product">
+                        <figure class="product-figure">
+                            <img src="images/mercedes benz/benz 1.jpg" alt="Mercedes Benz" />
+                        </figure>
+                        <div class="product-badge">
+                            <div class="product-type">BENZ</div>
+                            <h3 class="product-name">Mercedes Benz</h3>
+                            <p class="product-price">$8,900</p>
+                            <button class="view-details" data-name="Mercedes Benz" data-price="$8,900" data-images='["images/mercedes benz/benz 1.jpg","images/mercedes benz/benz 2.jpg","images/mercedes benz/benz 3.jpg","images/mercedes benz/benz 4.jpg"]'>View Details</button>
+                        </div>
+                    </article>
+
+                    <!-- Lexus -->
+                    <article class="product">
+                        <figure class="product-figure">
+                            <img src="images/lexus Jeep/lexus jeep 1.jpg" alt="Lexus" />
+                        </figure>
+                        <div class="product-badge">
+                            <div class="product-type">LEXUS</div>
+                            <h3 class="product-name">Lexus</h3>
+                            <p class="product-price">$7,200</p>
+                            <button class="view-details" data-name="Lexus" data-price="$7,200" data-images='["images/lexus Jeep/lexus jeep 1.jpg","images/lexus Jeep/lexus jeep 2.jpg","images/lexus Jeep/lexus jeep 3.jpg","images/lexus Jeep/lexus jeep 4.jpg","images/lexus Jeep/lexus jeep 5.jpg"]'>View Details</button>
+                        </div>
+                    </article>
+
+                    <!-- Ford Explorer -->
+                    <article class="product">
+                        <figure class="product-figure">
+                            <img src="images/ford explorer/ford explorer 1.jpg" alt="Ford Explorer" />
+                        </figure>
+                        <div class="product-badge">
+                            <div class="product-type">FORD</div>
+                            <h3 class="product-name">Ford Explorer</h3>
+                            <p class="product-price">$6,350</p>
+                            <button class="view-details" data-name="Ford Explorer" data-price="$6,350" data-images='["images/ford explorer/ford explorer 1.jpg","images/ford explorer/ford explorer 2.jpg","images/ford explorer/ford explorer 3.jpg","images/ford explorer/ford explorer 4.jpg","images/ford explorer/ford explorer 5.jpg"]'>View Details</button>
+                        </div>
+                    </article>
+
+                    <!-- Wrangler -->
+                    <article class="product">
+                        <figure class="product-figure">
+                            <img src="images/wrangler jeep/wrangler jeep 1.jpg" alt="Wrangler Jeep" />
+                        </figure>
+                        <div class="product-badge">
+                            <div class="product-type">JEEP</div>
+                            <h3 class="product-name">Wrangler Jeep</h3>
+                            <p class="product-price">$6,800</p>
+                            <button class="view-details" data-name="Wrangler Jeep" data-price="$6,800" data-images='["images/wrangler jeep/wrangler jeep 1.jpg","images/wrangler jeep/wrangler jeep 2.jpg","images/wrangler jeep/wrangler jeep 3.jpg","images/wrangler jeep/wrangler jeep 4.jpg","images/wrangler jeep/wrangler jeep 5.jpg"]'>View Details</button>
+                        </div>
+                    </article>
+
+                    <!-- Toyota Avalon -->
+                    <article class="product">
+                        <figure class="product-figure">
+                            <img src="images/toyota avalon/toyota avalon 1.jpg" alt="Toyota Avalon" />
+                        </figure>
+                        <div class="product-badge">
+                            <div class="product-type">TOYOTA</div>
+                            <h3 class="product-name">Toyota Avalon</h3>
+                            <p class="product-price">$5,900</p>
+                            <button class="view-details" data-name="Toyota Avalon" data-price="$5,900" data-images='["images/toyota avalon/toyota avalon 1.jpg","images/toyota avalon/toyota avalon 2.jpg","images/toyota avalon/toyota avalon 3.jpg","images/toyota avalon/toyota avalon 4.jpg","images/toyota avalon/toyota avalon 5.jpg"]'>View Details</button>
+                        </div>
+                    </article>
+
+                    <!-- Toyota RAV4 -->
+                    <article class="product">
+                        <figure class="product-figure">
+                            <img src="images/toyota Rav4/toyota rav4  1.jpg" alt="Toyota RAV4" />
+                        </figure>
+                        <div class="product-badge">
+                            <div class="product-type">TOYOTA</div>
+                            <h3 class="product-name">Toyota RAV4</h3>
+                            <p class="product-price">$5,400</p>
+                            <button class="view-details" data-name="Toyota RAV4" data-price="$5,400" data-images='["images/toyota Rav4/toyota rav4  1.jpg","images/toyota Rav4/toyota rav4 2.jpg","images/toyota Rav4/toyota rav4 3.jpg","images/toyota Rav4/toyota rav4 4.jpg","images/toyota Rav4/toyota rav4 5.jpg"]'>View Details</button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section id="properties" class="section">
+                <h2 class="section-title">Properties</h2>
+                <div class="grid">
+                    <article class="product">
+                        <figure class="product-figure">
+                            <img src="images/properties/IMG-20251104-WA0250.jpg" alt="3-Bed Luxury Home" />
+                        </figure>
+                        <div class="product-badge">
+                            <div class="product-type">HOUSE</div>
+                            <h3 class="product-name">3-Bed Luxury Home</h3>
+                            <p class="product-price">$120,000</p>
+                            <button class="view-details" data-name="3-Bed Luxury Home" data-price="$120,000" data-images='["images/properties/IMG-20251104-WA0250.jpg","images/properties/IMG-20251104-WA0252.jpg","images/properties/IMG-20251104-WA0255.jpg"]'>View Details</button>
+                        </div>
+                    </article>
+
+                    <article class="product">
+                        <figure class="product-figure">
+                            <img src="images/properties/IMG-20251104-WA0252.jpg" alt="Modern 2-Bed Apartment" />
+                        </figure>
+                        <div class="product-badge">
+                            <div class="product-type">APARTMENT</div>
+                            <h3 class="product-name">Modern 2-Bed Apartment</h3>
+                            <p class="product-price">$85,000</p>
+                            <button class="view-details" data-name="Modern 2-Bed Apartment" data-price="$85,000" data-images='["images/properties/IMG-20251104-WA0250.jpg","images/properties/IMG-20251104-WA0252.jpg","images/properties/IMG-20251104-WA0255.jpg"]'>View Details</button>
+                        </div>
+                    </article>
+
+                    <article class="product">
+                        <figure class="product-figure">
+                            <img src="images/properties/IMG-20251104-WA0255.jpg" alt="Cozy Family Bungalow" />
+                        </figure>
+                        <div class="product-badge">
+                            <div class="product-type">BUNGALOW</div>
+                            <h3 class="product-name">Cozy Family Bungalow</h3>
+                            <p class="product-price">$95,000</p>
+                            <button class="view-details" data-name="Cozy Family Bungalow" data-price="$95,000" data-images='["images/properties/IMG-20251104-WA0250.jpg","images/properties/IMG-20251104-WA0252.jpg","images/properties/IMG-20251104-WA0255.jpg"]'>View Details</button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section id="about" class="section about">
+                <h2 class="section-title">About Us</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h3>Who we are</h3>
+                        <p>
+                            SUNBEST MOTORS NIG LTD connects buyers with high-quality vehicles and verified properties. We handle inspection, documentation and transport — so you get a smooth, trusted buying experience.
+                        </p>
+                        <p>
+                            Our inventory is updated regularly. Contact us for bookings and bespoke requests.
+                        </p>
+                    </div>
+                    <div class="about-image">
+                        <img src="images/ford explorer/ford explorer 2.jpg" alt="About image" />
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Modal -->
+        <div id="productModal" class="modal" aria-hidden="true">
+            <div class="modal-backdrop" id="modalBackdrop"></div>
+            <div class="modal-panel">
+                <button class="modal-close" id="modalClose">×</button>
+                <div class="modal-body">
+                    <div class="gallery">
+                        <button class="gallery-nav prev" id="prevBtn">‹</button>
+                        <img id="galleryImage" src="" alt="Gallery image" />
+                        <button class="gallery-nav next" id="nextBtn">›</button>
+                        <div class="thumbnail-strip" id="thumbnailStrip" aria-hidden="false"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 id="modalName"></h3>
+                        <p id="modalPrice"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer / Contact -->
+        <footer id="contact" class="site-footer">
+            <div class="container footer-inner">
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p>Email: <a href="mailto:info@sunbest.com">info@sunbest.com</a></p>
+                    <p>Phone: <a href="tel:+2348012345678">+234 801 234 5678</a></p>
+                    <p>Address: 123 Motorway Ave, Lagos, Nigeria</p>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Sign up for new listings and offers</p>
+                    <form id="newsletterForm">
+                        <input type="email" placeholder="Your email" required />
+                        <button class="btn btn-primary" type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="site-credits">© <span id="year"></span> SUNBEST ENTERPRISES NIG LTD</div>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
